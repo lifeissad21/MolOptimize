@@ -1,0 +1,6 @@
+$ python3 scripts/jtvae_tensorize_shards.py --repo-path external/JTNN-VAE --input data/jtvae/zinc250k_test/train_smiles.txt --output-dir data/jtvae/zinc250k_test/tensors --shard-size 256 --overwrite
+Input File read
+Wrote /Users/gpm/Desktop/Repos/Professional_Projects/MolOptimize/data/jtvae/zinc250k_test/tensors/tensor-0000.p with 256 molecules
+Input File read
+Wrote /Users/gpm/Desktop/Repos/Professional_Projects/MolOptimize/data/jtvae/zinc250k_test/tensors/tensor-0001.p with 221 molecules
+Tensorized 477 molecules into 2 shard(s)

@@ -1,0 +1,21 @@
+latent_path: data/latent/dummy_latents.npy
+scored_csv_path: data/processed/scored_molecules.parquet
+property_model_path: models/property_predictor.pt
+output:
+  optimized_latents_path: results/optimized_latents.npy
+  generated_smiles_path: results/generated_molecules.smi
+  raw_results_path: results/raw_generated_candidates.parquet
+optimization:
+  seed: 42
+  population_size: 8
+  generations: 1
+  elite_fraction: 0.25
+  mutation_sigma: 0.1
+  initial_seed_strategy: top_k
+  top_k: 8
+  device: cpu
+jtvae:
+  use_dummy: true
+  latent_dim: 8
+  model_path: null
+  vocab_path: null

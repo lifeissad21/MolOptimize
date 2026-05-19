@@ -1,0 +1,24 @@
+backend: subprocess
+
+repo_path: external/JTNN-VAE
+python_executable: python3
+
+model_path: models/jtvae/zinc250k/model.completed
+vocab_path: data/jtvae/zinc250k/vocab.txt
+
+device: cpu
+batch_size: 32
+
+latent_layout:
+  combine_method: concat
+  tree_dim: 28
+  graph_dim: 28
+  total_dim: 56
+
+scripts:
+  encode_script: scripts/jtvae_encode_backend.py
+  decode_script: scripts/jtvae_decode_backend.py
+
+failure_handling:
+  failed_decode_value: ""
+  continue_on_decode_failure: true

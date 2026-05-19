@@ -1,0 +1,13 @@
+use_qed: true
+use_logp: true
+use_sa_score: false
+weights:
+  qed: 0.5
+  logp_score: 0.3
+  sa_score: -0.2
+logp_ideal_range:
+  low: 1.0
+  high: 3.0
+required_columns:
+- qed
+- logp

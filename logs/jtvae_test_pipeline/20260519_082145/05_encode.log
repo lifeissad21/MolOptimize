@@ -1,0 +1,65 @@
+$ python3 scripts/jtvae_encode_backend.py --repo-path external/JTNN-VAE --model-path models/jtvae/zinc250k_test/model.completed --vocab-path data/jtvae/zinc250k_test/vocab.txt --input data/processed/jtvae_encode_input.csv --output data/latent/jtvae_latents.npy --diagnostics-output data/latent/jtvae_encode_diagnostics_jtvae_test.csv --device cpu --batch-size 8
+loaded repo path: external/JTNN-VAE
+patched feature dims from checkpoint: mpn_atom=99 mpn_bond=11 jtmpn_atom=95 jtmpn_bond=5
+loaded vocab path: data/jtvae/zinc250k_test/vocab.txt
+loaded model path: models/jtvae/zinc250k_test/model.completed
+inferred hidden_size=128 tree_dim=28 graph_dim=28
+Number of input molecules: 512
+Prevalidating 512 molecules for JTNN tree decomposition...
+
+JTNN prevalidation:   0%|          | 0/512 [00:00<?, ?mol/s]
+JTNN prevalidation:   6%|▌         | 30/512 [00:00<00:01, 292.75mol/s]
+JTNN prevalidation:  12%|█▎        | 64/512 [00:00<00:01, 317.71mol/s]
+JTNN prevalidation:  19%|█▉        | 99/512 [00:00<00:01, 331.38mol/s]
+JTNN prevalidation:  26%|██▌       | 134/512 [00:00<00:01, 335.82mol/s]
+JTNN prevalidation:  33%|███▎      | 170/512 [00:00<00:00, 342.85mol/s]
+JTNN prevalidation:  40%|████      | 205/512 [00:00<00:00, 343.67mol/s]
+JTNN prevalidation:  47%|████▋     | 242/512 [00:00<00:00, 350.35mol/s]
+JTNN prevalidation:  54%|█████▍    | 279/512 [00:00<00:00, 356.04mol/s]
+JTNN prevalidation:  62%|██████▏   | 315/512 [00:00<00:00, 352.59mol/s]
+JTNN prevalidation:  69%|██████▊   | 351/512 [00:01<00:00, 353.69mol/s]
+JTNN prevalidation:  76%|███████▌  | 387/512 [00:01<00:00, 340.93mol/s]
+JTNN prevalidation:  83%|████████▎ | 425/512 [00:01<00:00, 349.98mol/s]
+JTNN prevalidation:  90%|█████████ | 461/512 [00:01<00:00, 351.78mol/s]
+JTNN prevalidation:  97%|█████████▋| 497/512 [00:01<00:00, 343.05mol/s]
+JTNN prevalidation: 100%|██████████| 512/512 [00:01<00:00, 344.49mol/s]
+JTNN prevalidation complete: compatible=477 skipped=35
+Encoding 477 JTNN-compatible molecules in batches of 8...
+
+JT-VAE encode:   0%|          | 0/60 [00:00<?, ?batch/s]
+JT-VAE encode:   3%|▎         | 2/60 [00:00<00:04, 13.06batch/s]
+JT-VAE encode:   7%|▋         | 4/60 [00:00<00:03, 14.78batch/s]
+JT-VAE encode:  10%|█         | 6/60 [00:00<00:03, 15.98batch/s]
+JT-VAE encode:  13%|█▎        | 8/60 [00:00<00:03, 16.59batch/s]
+JT-VAE encode:  17%|█▋        | 10/60 [00:00<00:02, 16.87batch/s]
+JT-VAE encode:  20%|██        | 12/60 [00:00<00:02, 17.14batch/s]
+JT-VAE encode:  23%|██▎       | 14/60 [00:00<00:02, 17.39batch/s]
+JT-VAE encode:  27%|██▋       | 16/60 [00:00<00:02, 17.43batch/s]
+JT-VAE encode:  30%|███       | 18/60 [00:01<00:02, 17.75batch/s]
+JT-VAE encode:  33%|███▎      | 20/60 [00:01<00:02, 18.08batch/s]
+JT-VAE encode:  37%|███▋      | 22/60 [00:01<00:02, 17.74batch/s]
+JT-VAE encode:  40%|████      | 24/60 [00:01<00:02, 17.62batch/s]
+JT-VAE encode:  43%|████▎     | 26/60 [00:01<00:01, 17.93batch/s]
+JT-VAE encode:  47%|████▋     | 28/60 [00:01<00:01, 18.23batch/s]
+JT-VAE encode:  50%|█████     | 30/60 [00:01<00:01, 18.14batch/s]
+JT-VAE encode:  53%|█████▎    | 32/60 [00:01<00:01, 18.35batch/s]
+JT-VAE encode:  57%|█████▋    | 34/60 [00:01<00:01, 18.34batch/s]
+JT-VAE encode:  60%|██████    | 36/60 [00:02<00:01, 18.15batch/s]
+JT-VAE encode:  63%|██████▎   | 38/60 [00:02<00:01, 17.70batch/s]
+JT-VAE encode:  67%|██████▋   | 40/60 [00:02<00:01, 17.81batch/s]
+JT-VAE encode:  70%|███████   | 42/60 [00:02<00:01, 17.50batch/s]
+JT-VAE encode:  73%|███████▎  | 44/60 [00:02<00:00, 17.37batch/s]
+JT-VAE encode:  77%|███████▋  | 46/60 [00:02<00:00, 17.33batch/s]
+JT-VAE encode:  80%|████████  | 48/60 [00:02<00:00, 17.58batch/s]
+JT-VAE encode:  83%|████████▎ | 50/60 [00:02<00:00, 17.67batch/s]
+JT-VAE encode:  87%|████████▋ | 52/60 [00:02<00:00, 17.86batch/s]
+JT-VAE encode:  90%|█████████ | 54/60 [00:03<00:00, 17.61batch/s]
+JT-VAE encode:  93%|█████████▎| 56/60 [00:03<00:00, 17.26batch/s]
+JT-VAE encode:  97%|█████████▋| 58/60 [00:03<00:00, 17.49batch/s]
+JT-VAE encode: 100%|██████████| 60/60 [00:03<00:00, 17.59batch/s]
+Number successfully encoded: 477
+Number skipped/failed: 35
+Latent shape: (512, 56)
+Output path: data/latent/jtvae_latents.npy
+Metadata path: data/latent/jtvae_latents.metadata.json
+Diagnostics path: data/latent/jtvae_encode_diagnostics_jtvae_test.csv

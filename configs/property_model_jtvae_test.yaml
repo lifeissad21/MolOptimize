@@ -1,0 +1,23 @@
+latent_path: data/latent/jtvae_latents.npy
+scored_csv_path: data/processed/scored_molecules.parquet
+target_column: objective_score
+model_output_path: models/property_predictor_jtvae_test.pt
+metrics_output_path: results/property_model_jtvae_test_metrics.parquet
+
+training:
+  seed: 42
+  test_size: 0.2
+  val_size: 0.2
+  batch_size: 4
+  epochs: 20
+  learning_rate: 0.001
+  weight_decay: 0.0001
+  hidden_dims:
+    - 64
+    - 32
+  dropout: 0.1
+  device: auto
+  early_stopping_patience: 5
+  epoch_checkpoint_dir: models/property_model_jtvae_test_epochs
+  epoch_metrics_output_path: results/property_model_jtvae_test_epoch_metrics.parquet
+  save_epoch_checkpoints: true

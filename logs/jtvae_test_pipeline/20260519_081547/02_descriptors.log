@@ -1,0 +1,1 @@
+$ /opt/miniconda3/envs/mol-latent-optimizer/bin/python3 -m src.descriptors --input data/processed/clean_molecules.parquet --output data/processed/descriptors.parquet

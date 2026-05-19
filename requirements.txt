@@ -1,0 +1,10 @@
+numpy
+polars
+pyarrow
+pyyaml
+tqdm
+scikit-learn
+torch
+rdkit
+matplotlib
+pytest

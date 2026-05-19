@@ -1,0 +1,4 @@
+[submodule "external/JTNN-VAE"]
+	path = external/JTNN-VAE
+	url = https://github.com/YOUR_USERNAME/JTNN-VAE.git
+	branch = moloptimize-patches

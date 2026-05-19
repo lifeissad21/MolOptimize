@@ -1,0 +1,1 @@
+$ /opt/miniconda3/envs/mol-latent-optimizer/bin/python3 -m src.preprocess --input data/raw/zinc250k/250k_rndm_zinc_drugs_clean_3.csv --output data/jtvae/zinc250k_test/clean_molecules.parquet --config configs/preprocessing_jtvae_test.yaml

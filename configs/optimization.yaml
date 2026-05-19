@@ -1,0 +1,36 @@
+latent_path: data/latent/jtvae_latents.npy
+scored_csv_path: data/processed/scored_molecules.parquet
+property_model_path: models/property_predictor.pt
+
+output:
+  optimized_latents_path: results/optimized_latents.npy
+  generated_smiles_path: results/generated_molecules.smi
+  raw_results_path: results/raw_generated_candidates.parquet
+
+optimization:
+  seed: 42
+  population_size: 256
+  generations: 25
+  elite_fraction: 0.10
+  mutation_sigma: 0.20
+  initial_seed_strategy: top_k
+  top_k: 100
+  device: auto
+
+jtvae:
+  use_dummy: false
+  repo_path: external/JTNN-VAE
+  python_executable: python3
+  device: cpu
+  batch_size: 32
+  latent_dim: 56
+  model_path: models/jtvae/zinc250k/model.completed
+  vocab_path: data/jtvae/zinc250k/vocab.txt
+  latent_layout:
+    combine_method: concat
+    tree_dim: 28
+    graph_dim: 28
+    total_dim: 56
+  scripts:
+    encode_script: scripts/jtvae_encode_backend.py
+    decode_script: scripts/jtvae_decode_backend.py

@@ -1,0 +1,1 @@
+$ /opt/miniconda3/envs/mol-latent-optimizer/bin/python3 -m src.evaluate --generated results/raw_generated_candidates_jtvae_test.parquet --training data/processed/scored_molecules.parquet --output results/ranked_candidates_jtvae_test.parquet --summary results/evaluation_summary_jtvae_test.parquet --sdf results/generated_molecules_jtvae_test.sdf

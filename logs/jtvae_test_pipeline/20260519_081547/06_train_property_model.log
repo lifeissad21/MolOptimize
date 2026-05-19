@@ -1,0 +1,17 @@
+$ /opt/miniconda3/envs/mol-latent-optimizer/bin/python3 -m src.train_property_model --config configs/property_model_jtvae_test.yaml
+Using PyTorch device: mps
+epoch=001 train_mse=0.042195 val_mse=0.018067 val_rmse=0.134413
+epoch=002 train_mse=0.033158 val_mse=0.016708 val_rmse=0.129260
+epoch=003 train_mse=0.026428 val_mse=0.016342 val_rmse=0.127835
+epoch=004 train_mse=0.025945 val_mse=0.016304 val_rmse=0.127687
+epoch=005 train_mse=0.022513 val_mse=0.016282 val_rmse=0.127600
+epoch=006 train_mse=0.022246 val_mse=0.017287 val_rmse=0.131479
+epoch=007 train_mse=0.022260 val_mse=0.016999 val_rmse=0.130382
+epoch=008 train_mse=0.022484 val_mse=0.015998 val_rmse=0.126481
+epoch=009 train_mse=0.022493 val_mse=0.016105 val_rmse=0.126905
+epoch=010 train_mse=0.021122 val_mse=0.016650 val_rmse=0.129034
+epoch=011 train_mse=0.021542 val_mse=0.024964 val_rmse=0.157999
+epoch=012 train_mse=0.024101 val_mse=0.016374 val_rmse=0.127961
+epoch=013 train_mse=0.022592 val_mse=0.017142 val_rmse=0.130928
+Early stopping after epoch 13; best_val_loss=0.015998
+test mse=0.016595 rmse=0.128823 mae=0.110702 r2=-0.105729

@@ -1,0 +1,18 @@
+latent_path: data/latent/dummy_latents.npy
+scored_csv_path: data/processed/scored_molecules.parquet
+target_column: objective_score
+model_output_path: models/property_predictor.pt
+metrics_output_path: results/property_model_metrics.parquet
+training:
+  seed: 42
+  test_size: 0.2
+  val_size: 0.2
+  batch_size: 4
+  epochs: 2
+  learning_rate: 0.01
+  weight_decay: 0.0
+  hidden_dims:
+  - 16
+  dropout: 0.0
+  device: cpu
+  early_stopping_patience: 2

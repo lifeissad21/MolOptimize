@@ -1,0 +1,55 @@
+$ python3 external/JTNN-VAE/fast_molvae/vae_train.py --train data/jtvae/zinc250k_test/tensors --vocab data/jtvae/zinc250k_test/vocab.txt --save_dir models/jtvae/zinc250k_test --hidden_size 128 --batch_size 8 --latent_size 56 --depthT 5 --depthG 3 --lr 0.001 --clip_norm 50.0 --beta 0.0 --step_beta 0.002 --max_beta 1.0 --warmup 1000 --epoch 1 --anneal_rate 0.9 --anneal_iter 1000 --kl_anneal_iter 500 --print_iter 10 --save_iter 100 --num_workers 0
+/opt/miniconda3/envs/mol-latent-optimizer/lib/python3.14/site-packages/torch/nn/modules/loss.py:44: UserWarning: size_average and reduce args will be deprecated, please use reduction='sum' instead.
+  self.reduction: str = _Reduction.legacy_get_string(size_average, reduce)
+Namespace(train='data/jtvae/zinc250k_test/tensors', vocab='data/jtvae/zinc250k_test/vocab.txt', save_dir='models/jtvae/zinc250k_test', load_epoch=0, hidden_size=128, batch_size=8, latent_size=56, depthT=5, depthG=3, lr=0.001, clip_norm=50.0, beta=0.0, step_beta=0.002, max_beta=1.0, warmup=1000, epoch=1, anneal_rate=0.9, anneal_iter=1000, kl_anneal_iter=500, print_iter=10, save_iter=100, num_workers=0)
+JTNNVAE(
+  (jtnn): JTNNEncoder(
+    (embedding): Embedding(134, 128)
+    (outputNN): Sequential(
+      (0): Linear(in_features=256, out_features=128, bias=True)
+      (1): ReLU()
+    )
+    (GRU): GraphGRU(
+      (W_z): Linear(in_features=256, out_features=128, bias=True)
+      (W_r): Linear(in_features=128, out_features=128, bias=False)
+      (U_r): Linear(in_features=128, out_features=128, bias=True)
+      (W_h): Linear(in_features=256, out_features=128, bias=True)
+    )
+  )
+  (decoder): JTNNDecoder(
+    (embedding): Embedding(134, 128)
+    (W_z): Linear(in_features=256, out_features=128, bias=True)
+    (U_r): Linear(in_features=128, out_features=128, bias=False)
+    (W_r): Linear(in_features=128, out_features=128, bias=True)
+    (W_h): Linear(in_features=256, out_features=128, bias=True)
+    (W): Linear(in_features=156, out_features=128, bias=True)
+    (U): Linear(in_features=156, out_features=128, bias=True)
+    (U_i): Linear(in_features=256, out_features=128, bias=True)
+    (W_o): Linear(in_features=128, out_features=134, bias=True)
+    (U_o): Linear(in_features=128, out_features=1, bias=True)
+    (pred_loss): CrossEntropyLoss()
+    (stop_loss): BCEWithLogitsLoss()
+  )
+  (jtmpn): JTMPN(
+    (W_i): Linear(in_features=100, out_features=128, bias=False)
+    (W_h): Linear(in_features=128, out_features=128, bias=False)
+    (W_o): Linear(in_features=223, out_features=128, bias=True)
+  )
+  (mpn): MPN(
+    (W_i): Linear(in_features=110, out_features=128, bias=False)
+    (W_h): Linear(in_features=128, out_features=128, bias=False)
+    (W_o): Linear(in_features=227, out_features=128, bias=True)
+  )
+  (A_assm): Linear(in_features=28, out_features=128, bias=False)
+  (assm_loss): CrossEntropyLoss()
+  (T_mean): Linear(in_features=128, out_features=28, bias=True)
+  (T_var): Linear(in_features=128, out_features=28, bias=True)
+  (G_mean): Linear(in_features=128, out_features=28, bias=True)
+  (G_var): Linear(in_features=128, out_features=28, bias=True)
+)
+Model #Params: 490K
+[10] Beta: 0.000, KL: 26.76, Word: 4.07, Topo: 53.65, Assm: 47.98, PNorm: 57.26, GNorm: 23.16
+[20] Beta: 0.000, KL: 129.76, Word: 12.50, Topo: 64.40, Assm: 51.41, PNorm: 57.50, GNorm: 34.71
+[30] Beta: 0.000, KL: 163.45, Word: 22.26, Topo: 77.44, Assm: 61.21, PNorm: 57.65, GNorm: 33.75
+[40] Beta: 0.000, KL: 162.57, Word: 24.23, Topo: 79.80, Assm: 48.52, PNorm: 57.80, GNorm: 26.72
+[50] Beta: 0.000, KL: 161.63, Word: 24.63, Topo: 80.85, Assm: 52.86, PNorm: 57.93, GNorm: 47.11

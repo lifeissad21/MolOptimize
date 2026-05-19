@@ -1,0 +1,18 @@
+min_mw: 0
+max_mw: 800
+min_heavy_atoms: 1
+max_heavy_atoms: 100
+allowed_atoms:
+- C
+- H
+- N
+- O
+- S
+- P
+- F
+- Cl
+- Br
+- I
+max_abs_formal_charge: 2
+keep_largest_fragment: true
+remove_duplicates: true

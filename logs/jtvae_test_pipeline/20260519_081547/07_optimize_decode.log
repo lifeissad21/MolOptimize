@@ -1,0 +1,7 @@
+$ /opt/miniconda3/envs/mol-latent-optimizer/bin/python3 -m src.optimize_latent --config configs/optimization_jtvae_test.yaml
+Using PyTorch device for optimization scoring: cpu
+Filtering non-finite latent rows before optimization: keeping 477 of 512
+generation=000 best=0.629281 mean=0.592191 population_size=16
+generation=001 best=0.629045 mean=0.611161 population_size=16
+generation=002 best=0.634606 mean=0.622790 population_size=16
+generation=003 best=0.636863 mean=0.628660 population_size=16

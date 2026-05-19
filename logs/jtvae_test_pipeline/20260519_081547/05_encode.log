@@ -1,0 +1,135 @@
+$ python3 scripts/jtvae_encode_backend.py --repo-path external/JTNN-VAE --model-path models/jtvae/zinc250k_test/model.completed --vocab-path data/jtvae/zinc250k_test/vocab.txt --input data/processed/jtvae_encode_input.csv --output data/latent/jtvae_latents.npy --diagnostics-output data/latent/jtvae_encode_diagnostics_jtvae_test.csv --device cpu --batch-size 8
+/opt/miniconda3/envs/mol-latent-optimizer/lib/python3.14/site-packages/torch/nn/modules/loss.py:44: UserWarning: size_average and reduce args will be deprecated, please use reduction='sum' instead.
+  self.reduction: str = _Reduction.legacy_get_string(size_average, reduce)
+[08:16:47] Can't kekulize mol.  Unkekulized atoms: 23
+[08:16:47] Can't kekulize mol.  Unkekulized atoms: 23
+WARNING: failed to encode row 3 (CCOC(=O)[C@@H]1CCCN(C(=O)c2nc(-c3ccc(C)cc3)n3c2CCCCC3)C1): Can't kekulize mol.  Unkekulized atoms: 23
+[08:16:47] Can't kekulize mol.  Unkekulized atoms: 1 2 12 15 23
+[08:16:47] Can't kekulize mol.  Unkekulized atoms: 1 2 12 15 23
+WARNING: failed to encode row 8 (Cc1c(/C=N/c2cc(Br)ccn2)c(O)n2c(nc3ccccc32)c1C#N): Can't kekulize mol.  Unkekulized atoms: 1 2 12 15 23
+[08:16:47] Can't kekulize mol.  Unkekulized atoms: 5
+[08:16:47] Can't kekulize mol.  Unkekulized atoms: 5
+WARNING: failed to encode row 27 (CC(=O)Nc1c2n(c3ccccc13)C[C@](C)(C(=O)NC1CCCCC1)N(C1CCCCC1)C2=O): Can't kekulize mol.  Unkekulized atoms: 5
+[08:16:47] Can't kekulize mol.  Unkekulized atoms: 1 2 3 4 23
+WARNING: failed to encode row 29 (Cc1cccn2c(=O)c(C(=O)NC[C@H]3CCO[C@@H]3C(C)C)cnc12): Can't kekulize mol.  Unkekulized atoms: 1 2 3 4 23
+[08:16:48] Can't kekulize mol.  Unkekulized atoms: 11
+[08:16:48] Can't kekulize mol.  Unkekulized atoms: 11
+WARNING: failed to encode row 74 (COc1cccc(CN2CCc3nnc(CCc4ccccc4)n3CC2)c1): Can't kekulize mol.  Unkekulized atoms: 11
+[08:16:48] Can't kekulize mol.  Unkekulized atoms: 12 13 14 15 16
+[08:16:48] Can't kekulize mol.  Unkekulized atoms: 12 13 14 15 16
+WARNING: failed to encode row 88 (C[C@H](OC(=O)c1nc(C2CC2)n2ccccc12)c1cnc2ccccc2c1): Can't kekulize mol.  Unkekulized atoms: 12 13 14 15 16
+[08:16:48] Can't kekulize mol.  Unkekulized atoms: 26
+[08:16:48] Can't kekulize mol.  Unkekulized atoms: 26
+WARNING: failed to encode row 100 (COc1ccc([C@H]2C[C@@H](C(F)(F)F)n3nc(C(=O)NC4CCCCC4)cc3N2)cc1OC): Can't kekulize mol.  Unkekulized atoms: 26
+[08:16:48] Can't kekulize mol.  Unkekulized atoms: 1 2 3 4 26
+[08:16:48] Can't kekulize mol.  Unkekulized atoms: 1 2 3 4 26
+WARNING: failed to encode row 122 (Cc1ccc2ncc(C(=O)Nc3ncccc3OCc3ccncc3)n2c1): Can't kekulize mol.  Unkekulized atoms: 1 2 3 4 26
+[08:16:48] Can't kekulize mol.  Unkekulized atoms: 9
+[08:16:48] Can't kekulize mol.  Unkekulized atoms: 9
+WARNING: failed to encode row 128 (CSc1ccc(/C=c2\sc3ncnn3c2=O)cc1): Can't kekulize mol.  Unkekulized atoms: 9
+[08:16:48] Can't kekulize mol.  Unkekulized atoms: 3 26 31
+[08:16:48] Can't kekulize mol.  Unkekulized atoms: 3 26 31
+WARNING: failed to encode row 162 (Cc1cc2n(C[C@H](O)CO[C@H](c3ccccc3)c3ccccc3C)c(=O)c3ccccc3n2n1): Can't kekulize mol.  Unkekulized atoms: 3 26 31
+[08:16:49] Can't kekulize mol.  Unkekulized atoms: 7 8 9 10 11
+[08:16:49] Can't kekulize mol.  Unkekulized atoms: 7 8 9 10 11
+WARNING: failed to encode row 202 (O=C1O[C@H](C(=O)Nc2ccnc3ccnn23)Cc2ccccc21): Can't kekulize mol.  Unkekulized atoms: 7 8 9 10 11
+[08:16:49] Can't kekulize mol.  Unkekulized atoms: 14
+WARNING: failed to encode row 205 (Cc1ccc(CNC(=O)NCc2nnc3n2CCC3)s1): Can't kekulize mol.  Unkekulized atoms: 14
+[08:16:49] Can't kekulize mol.  Unkekulized atoms: 9 10 12 13 22
+[08:16:49] Can't kekulize mol.  Unkekulized atoms: 9 10 12 13 22
+WARNING: failed to encode row 219 (CCCCNC(=O)CCc1c(C)nc2c3ccccc3nn2c1C): Can't kekulize mol.  Unkekulized atoms: 9 10 12 13 22
+[08:16:49] Can't kekulize mol.  Unkekulized atoms: 21
+[08:16:49] Can't kekulize mol.  Unkekulized atoms: 21
+WARNING: failed to encode row 226 (COc1ccc([C@H]2C(C(=O)NCc3ccccc3)=C(C)Nc3ncnn32)cc1OC): Can't kekulize mol.  Unkekulized atoms: 21
+[08:16:49] Can't kekulize mol.  Unkekulized atoms: 6
+WARNING: failed to encode row 227 (Cc1cc(=O)n2c(n1)SC[C@@H]2CC(=O)NCCC(C)C): Can't kekulize mol.  Unkekulized atoms: 6
+[08:16:49] Can't kekulize mol.  Unkekulized atoms: 4 5 6 7 12
+[08:16:49] Can't kekulize mol.  Unkekulized atoms: 4 5 6 7 12
+WARNING: failed to encode row 242 (C[C@@H]([C@@H](O)c1ccc2ncnn2c1)[N+](=O)[O-]): Can't kekulize mol.  Unkekulized atoms: 4 5 6 7 12
+[08:16:49] Can't kekulize mol.  Unkekulized atoms: 10
+WARNING: failed to encode row 247 (COc1ccc(N2CCn3c2nn(CC(N)=O)c(=O)c3=O)cc1): Can't kekulize mol.  Unkekulized atoms: 10
+[08:16:49] Can't kekulize mol.  Unkekulized atoms: 16
+[08:16:49] Can't kekulize mol.  Unkekulized atoms: 16
+WARNING: failed to encode row 263 (Fc1ccc([C@@H]2C[C@@H](c3ccc(Br)cc3)Nc3ncnn32)cc1Br): Can't kekulize mol.  Unkekulized atoms: 16
+[08:16:49] Can't kekulize mol.  Unkekulized atoms: 26 27 28 29 30
+[08:16:49] Can't kekulize mol.  Unkekulized atoms: 26 27 28 29 30
+WARNING: failed to encode row 271 (CN(Cc1ccno1)Cc1c(C(=O)N2CC[NH+](C3CCCCC3)CC2)nc2ccccn12): Can't kekulize mol.  Unkekulized atoms: 26 27 28 29 30
+[08:16:50] Can't kekulize mol.  Unkekulized atoms: 11 12 13 14 15
+[08:16:50] Can't kekulize mol.  Unkekulized atoms: 11 12 13 14 15
+WARNING: failed to encode row 290 (COC(=O)CCN(Cc1cnc2ncccn12)C1CCOCC1): Can't kekulize mol.  Unkekulized atoms: 11 12 13 14 15
+[08:16:50] Can't kekulize mol.  Unkekulized atoms: 17 18 19 26 31
+[08:16:50] Can't kekulize mol.  Unkekulized atoms: 17 18 19 26 31
+WARNING: failed to encode row 304 (O=C(c1cccs1)N(Cc1ccc(F)cc1)Cc1cc(-c2ccccc2)cn2nnnc12): Can't kekulize mol.  Unkekulized atoms: 17 18 19 26 31
+[08:16:50] Can't kekulize mol.  Unkekulized atoms: 5 6 10 11 12
+WARNING: failed to encode row 306 (c1cc(-c2nc3c4cn[nH]c4ncn3n2)ccc1COc1ccc2c(c1)CCC2): Can't kekulize mol.  Unkekulized atoms: 5 6 10 11 12
+[08:16:50] Can't kekulize mol.  Unkekulized atoms: 11 13 14
+[08:16:50] Can't kekulize mol.  Unkekulized atoms: 11 13 14
+WARNING: failed to encode row 314 (O=C(c1c(-c2ccccc2)nc2sc3c(n12)CCCC3)C(F)(F)F): Can't kekulize mol.  Unkekulized atoms: 11 13 14
+[08:16:50] Can't kekulize mol.  Unkekulized atoms: 1 2 3 8 20
+[08:16:50] Can't kekulize mol.  Unkekulized atoms: 1 2 3 8 20
+WARNING: failed to encode row 338 (Cc1nc2ncnn2c(NCCOC2CCCCCC2)c1C): Can't kekulize mol.  Unkekulized atoms: 1 2 3 8 20
+[08:16:50] Can't kekulize mol.  Unkekulized atoms: 4
+WARNING: failed to encode row 342 (CCc1nc2n(n1)CCC[C@H]2NC(=O)c1ccc(-n2cc(C)cn2)cc1): Can't kekulize mol.  Unkekulized atoms: 4
+[08:16:50] Can't kekulize mol.  Unkekulized atoms: 8
+[08:16:50] Can't kekulize mol.  Unkekulized atoms: 8
+WARNING: failed to encode row 356 (CCCc1cc(=O)n2c(n1)SC[C@@H]2CC(=O)Nc1cccc(Cl)c1Cl): Can't kekulize mol.  Unkekulized atoms: 8
+[08:16:50] Can't kekulize mol.  Unkekulized atoms: 22
+[08:16:50] Can't kekulize mol.  Unkekulized atoms: 22
+WARNING: failed to encode row 377 (Cc1ccccc1COc1ccc([C@@H]2C3=C(CCCC3=O)Nc3nnnn32)cc1): Can't kekulize mol.  Unkekulized atoms: 22
+[08:16:51] Can't kekulize mol.  Unkekulized atoms: 15 16 17 18 20
+[08:16:51] Can't kekulize mol.  Unkekulized atoms: 15 16 17 18 20
+WARNING: failed to encode row 400 (CNC(=O)[C@H](C)CN(C)Cc1cc(=O)n2cccc(C)c2[nH+]1): Can't kekulize mol.  Unkekulized atoms: 15 16 17 18 20
+[08:16:51] 
+
+****
+Pre-condition Violation
+neither end atom traversed
+Violation occurred on line 366 in file /Users/runner/miniforge3/conda-bld/rdkit-meta_1779055318529/work/Code/GraphMol/Canon.cpp
+Failed Expression: atomVisitOrders[dblBond->getBeginAtomIdx()] > 0 || atomVisitOrders[dblBond->getEndAtomIdx()] > 0
+****
+
+[08:16:51] 
+
+****
+Pre-condition Violation
+neither end atom traversed
+Violation occurred on line 366 in file /Users/runner/miniforge3/conda-bld/rdkit-meta_1779055318529/work/Code/GraphMol/Canon.cpp
+Failed Expression: atomVisitOrders[dblBond->getBeginAtomIdx()] > 0 || atomVisitOrders[dblBond->getEndAtomIdx()] > 0
+****
+
+WARNING: failed to encode row 421 (C/C=C/C=C/C(=O)N1C[C@H](C)[C@H](C(=O)OC)C1): Pre-condition Violation
+	neither end atom traversed
+	Violation occurred on line 366 in file Code/GraphMol/Canon.cpp
+	Failed Expression: atomVisitOrders[dblBond->getBeginAtomIdx()] > 0 || atomVisitOrders[dblBond->getEndAtomIdx()] > 0
+	RDKIT: 2026.03.2
+	BOOST: 
+
+[08:16:51] Can't kekulize mol.  Unkekulized atoms: 3
+[08:16:51] Can't kekulize mol.  Unkekulized atoms: 3
+WARNING: failed to encode row 446 (Cc1nc2n(n1)CCC[C@@H]2N[C@@H]1CCc2c(Cl)cc(Cl)cc21): Can't kekulize mol.  Unkekulized atoms: 3
+[08:16:51] Can't kekulize mol.  Unkekulized atoms: 7 8 9 11 18
+[08:16:51] Can't kekulize mol.  Unkekulized atoms: 7 8 9 11 18
+WARNING: failed to encode row 463 (CC[C@H](Sc1nnc2cc(C)c3cc(C)cc(C)c3n12)C(=O)Nc1nnc(COC)s1): Can't kekulize mol.  Unkekulized atoms: 7 8 9 11 18
+[08:16:51] Can't kekulize mol.  Unkekulized atoms: 3 4 5 7 27
+[08:16:51] Can't kekulize mol.  Unkekulized atoms: 3 4 5 7 27
+WARNING: failed to encode row 465 (Cc1cc2nc(C)c(CCC(=O)NC[C@@H](c3ccccc3)N3CCOCC3)c(C)n2n1): Can't kekulize mol.  Unkekulized atoms: 3 4 5 7 27
+[08:16:51] Can't kekulize mol.  Unkekulized atoms: 16 17 19 20 21
+[08:16:51] Can't kekulize mol.  Unkekulized atoms: 16 17 19 20 21
+WARNING: failed to encode row 487 (COc1ccccc1[C@@H](C)NC(=O)c1cnc2c(C)cccn2c1=O): Can't kekulize mol.  Unkekulized atoms: 16 17 19 20 21
+[08:16:51] Can't kekulize mol.  Unkekulized atoms: 22 23 25
+[08:16:52] Can't kekulize mol.  Unkekulized atoms: 22 23 25
+WARNING: failed to encode row 491 (Cc1nc(-n2cccc2)sc1C(=O)Nc1cccc(-c2cn3ccsc3n2)c1): Can't kekulize mol.  Unkekulized atoms: 22 23 25
+[08:16:52] Can't kekulize mol.  Unkekulized atoms: 9
+[08:16:52] Can't kekulize mol.  Unkekulized atoms: 9
+WARNING: failed to encode row 508 (C=CCn1c(=O)c2c(nc3n2[C@H](C)C(C)=NN3C)n(C)c1=O): Can't kekulize mol.  Unkekulized atoms: 9
+loaded repo path: external/JTNN-VAE
+patched feature dims from checkpoint: mpn_atom=99 mpn_bond=11 jtmpn_atom=95 jtmpn_bond=5
+loaded vocab path: data/jtvae/zinc250k_test/vocab.txt
+loaded model path: models/jtvae/zinc250k_test/model.completed
+inferred hidden_size=128 tree_dim=28 graph_dim=28
+number of input molecules: 512
+number successfully encoded: 477
+latent shape: (512, 56)
+output path: data/latent/jtvae_latents.npy
+metadata path: data/latent/jtvae_latents.metadata.json
+diagnostics path: data/latent/jtvae_encode_diagnostics_jtvae_test.csv

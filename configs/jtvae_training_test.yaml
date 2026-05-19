@@ -1,0 +1,37 @@
+raw_input_path: data/raw/zinc250k/250k_rndm_zinc_drugs_clean_3.csv
+preprocessing_config: configs/preprocessing_jtvae_test.yaml
+
+outputs:
+  clean_molecules_path: data/jtvae/zinc250k_test/clean_molecules.parquet
+  train_smiles_path: data/jtvae/zinc250k_test/train_smiles.txt
+  compatibility_diagnostics_path: data/jtvae/zinc250k_test/jtvae_compatibility_diagnostics.csv
+  vocab_path: data/jtvae/zinc250k_test/vocab.txt
+  tensor_dir: data/jtvae/zinc250k_test/tensors
+  model_dir: models/jtvae/zinc250k_test
+
+jtvae:
+  repo_path: external/JTNN-VAE
+  python_executable: python3
+
+tensorize:
+  shard_size: 256
+
+training:
+  hidden_size: 128
+  latent_size: 56
+  depthT: 5
+  depthG: 3
+  batch_size: 8
+  epochs: 1
+  learning_rate: 0.001
+  clip_norm: 50.0
+  beta: 0.0
+  step_beta: 0.002
+  max_beta: 1.0
+  warmup: 1000
+  anneal_rate: 0.9
+  anneal_iter: 1000
+  kl_anneal_iter: 500
+  print_iter: 10
+  save_iter: 100
+  num_workers: 0

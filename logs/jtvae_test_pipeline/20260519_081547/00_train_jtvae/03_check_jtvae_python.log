@@ -1,0 +1,2 @@
+$ python3 -c import torch, rdkit; import fast_jtnn; print('JT-VAE Python dependency check passed')
+JT-VAE Python dependency check passed
